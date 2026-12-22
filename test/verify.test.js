@@ -134,9 +134,9 @@ lab.experiment('Check verification', () => {
 
     const payload = JSON.parse(res.payload)
     Code.expect(payload.error).to.equal(null)
-    Code.expect(payload.data).to.equal([
-      { verification_id: verificationId, document_id: documentHeaderId }
-    ])
+    Code.expect(payload.data).to.have.length(1)
+    Code.expect(payload.data[0]).to.include({ verification_id: verificationId, document_id: documentHeaderId })
+    Code.expect(payload.data[0].updated_at).to.exist()
   })
 
   lab.test('The API should update documents to verified by assigning the company id', async () => {
