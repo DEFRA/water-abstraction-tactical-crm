@@ -38,7 +38,6 @@ DROP FUNCTION IF EXISTS crm_v2.set_date_updated();
 
 -- 3. Drop the `updated_at` columns we added
 ALTER TABLE crm.entity_roles DROP COLUMN IF EXISTS updated_at;
-ALTER TABLE crm.roles DROP COLUMN IF EXISTS updated_at;
 ALTER TABLE crm.verification DROP COLUMN IF EXISTS updated_at;
 ALTER TABLE crm.verification_documents DROP COLUMN IF EXISTS updated_at;
 

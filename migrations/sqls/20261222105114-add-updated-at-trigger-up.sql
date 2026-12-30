@@ -18,7 +18,6 @@ BEGIN;
 
 -- 1. Add an `updated_at` column to the tables that don't have a 'last updated' column
 ALTER TABLE crm.entity_roles ADD COLUMN updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP;
-ALTER TABLE crm.roles ADD COLUMN updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP;
 ALTER TABLE crm.verification ADD COLUMN updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP;
 ALTER TABLE crm.verification_documents ADD COLUMN updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP;
 
